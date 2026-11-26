@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hacdias WebDAV">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#1b4350"/>
+  <path d="M53 165V83a13 13 0 0 1 13-13h47l16 18h58a13 13 0 0 1 13 13v64a13 13 0 0 1-13 13H66a13 13 0 0 1-13-13Z" fill="#b7ddd4"/>
+  <path d="M88 119h45l-12-12m47 35h-45l12 12" fill="none" stroke="#1b4350" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+</svg>
