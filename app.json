@@ -1,7 +1,7 @@
 {
   "id": "hacdias-webdav",
-  "recipe": "hacdias-webdav-v1",
-  "version": "5.17.3.1",
+  "recipe": "hacdias-webdav-v2",
+  "version": "5.17.3.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-hacdias-webdav#readme",
   "official": "https://github.com/hacdias/webdav",
@@ -13,21 +13,21 @@
       "auth": "Henrique Dias and contributors",
       "descript": "Store and transfer files on your NAS with an authenticated WebDAV server.",
       "important": "Connect a WebDAV client on port 19213. See the guide for the generated login.",
-      "release_note": "Initial TOS package using WebDAV 5.17.3."
+      "release_note": "Run first-start initialization and the application as non-root users."
     },
     "zh-cn": {
       "name": "Hacdias WebDAV",
       "auth": "Henrique Dias 及贡献者",
       "descript": "使用带身份验证的 WebDAV 服务在 NAS 上保存和传输文件。",
       "important": "使用 WebDAV 客户端连接 19213 端口，首次连接凭据见使用说明。",
-      "release_note": "基于 WebDAV 5.17.3 的首个 TOS 版本。"
+      "release_note": "首次初始化和应用服务均以非 root 用户运行。"
     },
     "zh-hk": {
       "name": "Hacdias WebDAV",
       "auth": "Henrique Dias 及貢獻者",
       "descript": "使用具身分驗證的 WebDAV 服務在 NAS 上儲存和傳輸檔案。",
       "important": "使用 WebDAV 用戶端連接 19213 連接埠，首次連接憑證請參閱使用說明。",
-      "release_note": "以 WebDAV 5.17.3 為基礎的首個 TOS 版本。"
+      "release_note": "首次初始化和應用服務均以非 root 使用者執行。"
     }
   }
 }
